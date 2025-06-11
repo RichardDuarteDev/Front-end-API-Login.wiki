@@ -11,5 +11,7 @@ No Work Space, o usuário poderá acessar um painel com os Sistemas da organiza�
 
 
 
-https://github.com/user-attachments/assets/0e82f2bc-2279-4cec-beea-c6d869aae139
+
+
+https://github.com/user-attachments/assets/ab795347-3dd6-4ea6-83c8-8117c7fa37cb
 
